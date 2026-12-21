@@ -1,5 +1,15 @@
 # OBSIDIAN · The Last Run
 
+[![Invitame un café](https://img.shields.io/badge/Invitame%20un%20caf%C3%A9-Buy%20Me%20a%20Coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/auvryon)
+
+Una pantera corre por desiertos y paisajes de aurora boreal. Corre, esquiva obstáculos y salta mientras cruzas 12 km hasta el santuario.
+
+| Desierto | Aurora boreal |
+| --- | --- |
+| ![Pantera en el desierto](docs/capturas/aterrizaje-desierto.jpg) | ![Pantera bajo la aurora boreal](docs/capturas/aurora.jpg) |
+
+![La pantera deja huellas y levanta nieve al aterrizar](docs/capturas/nieve.jpg)
+
 Abrí **OBSIDIAN.html** con Chrome o Chromium con WebGL 2 y pulsá **Jugar**. Es el único archivo que se distribuye. Se puede copiar solo a otra carpeta y jugar offline. No requiere cuentas, servicios externos, créditos ni componentes pagos. La aceleración gráfica es importante.
 
 En **Configuración → Escenario** podés elegir **Desierto** o **Aurora boreal**, también en pausa. El navegador recuerda tu elección. El cambio conserva la posición, las colisiones y los refugios. En la nieve usá F para romper las púas de hielo, C para pasar bajo los carámbanos y Espacio para saltar las grietas.
