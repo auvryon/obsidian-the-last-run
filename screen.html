@@ -1,0 +1,44 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>OBSIDIAN · The Last Run</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#100e0e;color:#fff4d8;font:15px Arial,sans-serif;overflow:hidden;user-select:none;touch-action:none;--gold:#f1c783}
+canvas,#shade,#flash{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+#shade{background:radial-gradient(ellipse,#120e0900 48%,#100a0744 95%),linear-gradient(0deg,#120d0cb8,transparent 24%)}
+.home #shade{background:linear-gradient(90deg,#100c0bdd,#19100b72 38%,transparent 70%),linear-gradient(0deg,#100907ad,transparent 34%),radial-gradient(ellipse,transparent 50%,#230e0733)}
+#flash{box-shadow:inset 0 0 15vw #e23812;opacity:0}
+[hidden]{display:none!important}
+#panel{position:absolute;left:6vw;top:50%;transform:translateY(-50%);width:42vw;text-align:center;text-shadow:0 2px 15px #180e07aa;max-height:96vh;overflow:auto;scrollbar-width:thin;padding:1rem 0}
+h1,h2{font:normal 7.5vw/.98 'Times New Roman',serif;margin:1.5vh 0;letter-spacing:.025em}
+h2{font-size:clamp(26px,3.6vw,68px);margin-bottom:3vh}
+small,#hud,button,#bottom,label,select,input,#note{font:bold clamp(10px,.9vw,17px) Arial;letter-spacing:.17em;text-transform:uppercase}
+.subtitle{display:flex;align-items:center;justify-content:center;gap:1.6vw;color:var(--gold);letter-spacing:.54em;font-size:1.25vw;margin-bottom:7vh}
+.subtitle:before,.subtitle:after{content:'';width:6vw;height:1px;background:currentColor}
+button{background:none;color:inherit;border:none;cursor:pointer;display:block;margin:auto;padding:1.7vh 1em;transition:.18s;text-shadow:inherit}
+button:hover,button:focus-visible{color:var(--gold);transform:scale(1.05)}
+.primary{background:linear-gradient(110deg,#deb067,#ffe0a0,#dfa858);color:#23170c;text-shadow:none;min-width:clamp(180px,19vw,340px);margin-bottom:2vh;letter-spacing:.28em;padding:2.1vh;clip-path:polygon(4% 0,96% 0,100% 50%,96% 100%,4% 100%,0 50%)}
+.primary:hover,.primary:focus-visible{filter:brightness(1.18);color:black}
+#bottom{position:absolute;bottom:4vh;right:3vw;display:flex;align-items:center;gap:1vw}
+#bottom button{border:1px solid #fff6;border-radius:100%;height:44px;width:44px;padding:10px}
+svg{vertical-align:middle}
+label,p{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:1.4vh auto;max-width:410px;padding:0 12px;line-height:1.45}
+p{font-size:clamp(12px,1.1vw,20px)}
+b,small{color:var(--gold)}
+#scenery{width:56%;letter-spacing:.06em}input,select{width:44%;background:#261a12;color:inherit;border:1px solid #fff3;padding:5px;accent-color:#efc384}
+#hud{position:absolute;inset:5vh 4vw;pointer-events:none;text-shadow:0 1px 5px black}
+#bars{position:absolute;bottom:0;width:18vw}i{height:5px;display:block;background:#19151588;margin:7px 0 12px}u{display:block;height:100%;background:#efb66b}
+#energy{background:#85ded1}
+#readout{position:absolute;bottom:0;right:0;text-align:right}#gait{color:var(--gold)}strong{font:italic 4vw Georgia;letter-spacing:0}
+#route{margin:auto;text-align:center;width:32vw}
+#note{position:absolute;top:21%;width:100%;text-align:center;pointer-events:none}
+#note span{padding:10px 20px;background:#130e0bbc;color:#ffdf9e}
+pre{position:absolute;top:10%;background:#000b;padding:10px;color:white}
+#touch{position:absolute;bottom:16%;width:100%;justify-content:space-between;display:none}
+#touch button{border:1px solid #fff9;background:#0006;border-radius:28px;padding:15px}
+@media(pointer:coarse){#touch{display:flex}}
+@media(max-aspect-ratio:1/1){#panel{width:94vw;left:3vw;top:60%;max-height:80vh}h1{font-size:16vw}.subtitle{font-size:3vw}.home #shade{background:linear-gradient(transparent,#100807d9 56%)}#route{width:80vw}#bars{width:36vw}}
+button:focus-visible,label:focus-within{outline:2px solid #ffdb95;outline-offset:2px;background-color:#332011d9}.primary:focus-visible{box-shadow:inset 0 0 0 4px #fff2c4;color:#1a1007}input:focus-visible,select:focus-visible{outline:1px solid #ffeabc}#panel{touch-action:pan-y}#panel button:focus-visible{scroll-margin:10px}
+</style>
+<body class="home"><canvas></canvas><div id="shade"></div><div id="flash"></div>
+<div id="hud" hidden><div id="route"><div id="region"></div><i><u id="progress"></u></i><div id="meters"></div></div><div id="bars">Vida <span id="life"></span><i><u id="hp"></u></i>Resistencia<i><u id="energy"></u></i></div><div id="readout"><div id="gait"></div><div id="speed"></div></div></div>
+<div id="note"></div><div id="panel">Preparando el desierto…</div>
+<div id="bottom"><button id="mute" aria-label="Silenciar"></button><button id="full" aria-label="Pantalla completa"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.6"><path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/></svg></button></div>
+<div id="touch" hidden></div><pre hidden></pre>
